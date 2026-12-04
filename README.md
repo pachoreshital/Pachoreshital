@@ -11,29 +11,31 @@ I'm a Computer Science student passionate about programming, technology and soft
 
 - 🎓 BSc Computer Science Student
 - 💻 Interested in Software Development
-- 🌱 Currently learning Java and Python
+- 🌱 Currently learning Power BI, Advance Excel, Data Visualization, Statistics 
 - 🌐 Exploring Web Development
 - 🎯 Looking for Fresher IT Job opportunities
 
-## 🛠️ Technical Skills
 
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+## 📊 Data Analytics Skills
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-Learning-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Microsoft Excel](https://img.shields.io/badge/Excel-Learning-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
 
-## 📚 Currently Learning
+## 🌱 Currently Learning
+- Power BI
+- Advanced Excel
+- Python Pandas
+- Data Visualization
+- Statistics
 
-- Web Development
-- Programming
-- Problem Solving
-
-## 🚀 My Projects
-
-- Coming Soon...
-
-## 🎯 Career Goal
+## 🚀 Projects
+- Sales Data Analysis (Coming Soon)
+- Customer Data Analysis (Coming Soon)
 
 To start my career in the IT industry and grow as a software developer.
 
